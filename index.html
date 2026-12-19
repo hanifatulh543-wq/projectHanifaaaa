@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hanifatul Hikmah — Portofolio Ilmu Komputer</title>
+  <meta
+    name="description"
+    content="Portofolio pribadi Hanifatul Hikmah, mahasiswa Ilmu Komputer dengan minat pada pengembangan web, logika pemrograman, dan kompetisi cerdas cermat."
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#profil" class="brand" aria-label="Beranda Hanifatul Hikmah">
+        HH<span class="brand-dot">.</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <div class="nav-links-wrap" id="navLinksWrap">
+          <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#profil" class="nav-link is-active">Profil</a></li>
+            <li><a href="#tentang" class="nav-link">Tentang &amp; Skill</a></li>
+            <li><a href="#proyek" class="nav-link">Proyek</a></li>
+            <li><a href="#pengalaman" class="nav-link">Pengalaman</a></li>
+            <li><a href="#kontak" class="nav-link">Kontak</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="themeToggle"
+          aria-label="Aktifkan mode gelap"
+          title="Ganti tema"
+        >
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menuToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="navLinksWrap"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. PROFIL / HERO -->
+    <section id="profil" class="hero section">
+      <div class="ambient-grid" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow hero-fade">
+            <span class="status-dot" aria-hidden="true"></span>
+            Ilmu Komputer &middot; Portofolio Pribadi
+          </p>
+
+          <h1 class="hero-title">
+            <span class="hero-mask"><span>Hanifatul</span></span>
+            <span class="hero-mask"><span>Hikmah<span class="accent-text">.</span></span></span>
+          </h1>
+
+          <p class="hero-lead hero-fade">
+            Mahasiswa Ilmu Komputer yang menggabungkan ketelitian berpikir dari
+            pengalaman cerdas cermat dengan eksplorasi pengembangan web
+            berbasis HTML, CSS, dan JavaScript.
+          </p>
+
+          <div class="hero-cta hero-fade">
+            <a href="#proyek" class="btn btn-primary magnetic">
+              <span>Lihat Proyek</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="8 7 17 7 17 16" />
+              </svg>
+            </a>
+            <a href="#kontak" class="btn btn-ghost magnetic">
+              <span>Hubungi via Instagram</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card-wrap hero-fade">
+          <article class="profile-card tilt-card" id="tiltCard" aria-label="Kartu profil ringkas">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="profile-card-top">
+              <span class="mono-label">PROFIL / 01</span>
+              <span class="pill">Aktif Belajar</span>
+            </div>
+
+            <div class="monogram" aria-hidden="true">HH</div>
+
+            <div class="profile-card-info">
+              <h2>Hanifatul Hikmah</h2>
+              <p>Mahasiswa Ilmu Komputer</p>
+            </div>
+
+            <dl class="profile-meta">
+              <div>
+                <dt>Fokus</dt>
+                <dd>Web &amp; Logika</dd>
+              </div>
+              <div>
+                <dt>Pengalaman</dt>
+                <dd>Cerdas Cermat</dd>
+              </div>
+              <div>
+                <dt>Teknologi</dt>
+                <dd>HTML, CSS, JS</dd>
+              </div>
+              <div>
+                <dt>Kontak</dt>
+                <dd>Instagram</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TENTANG & KEAHLIAN -->
+    <section id="tentang" class="section border-top">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label">02 / TENTANG &amp; SKILL</span>
+          <h2>Berpikir terstruktur, merancang dengan sederhana.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              Saya adalah mahasiswa <strong>Ilmu Komputer</strong> yang menyukai
+              antarmuka web bersih, mudah dibaca, dan fungsional. Bagi saya,
+              kode yang rapi dan desain minimalis membantu setiap informasi
+              tersampaikan tanpa gangguan visual berlebihan.
+            </p>
+            <p>
+              Ketertarikan pada dunia akademik dan kompetisi
+              <strong>cerdas cermat</strong> melatih saya untuk memahami konsep
+              secara cepat, mengambil keputusan dengan tenang, dan bekerja sama
+              dengan baik di dalam tim saat menghadapi batas waktu.
+            </p>
+
+            <div class="tag-cloud" aria-label="Keahlian utama lainnya">
+              <span class="tag">Pemecahan Masalah</span>
+              <span class="tag">Berpikir Analitis</span>
+              <span class="tag">Kerja Tim</span>
+              <span class="tag">Komunikasi</span>
+              <span class="tag">Desain Responsif</span>
+            </div>
+          </div>
+
+          <div class="skills-panel reveal">
+            <div class="skills-header">
+              <span class="mono-label">TINGKAT KEAHLIAN (DATA CONTOH)</span>
+            </div>
+
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-meta">
+                  <span>HTML5 &amp; Struktur Semantik</span>
+                  <span class="mono-value">85%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" style="--level: 0.85;"></div>
+                </div>
+              </li>
+
+              <li class="skill-item">
+                <div class="skill-meta">
+                  <span>CSS3 &amp; Tata Letak Responsif</span>
+                  <span class="mono-value">80%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" style="--level: 0.80;"></div>
+                </div>
+              </li>
+
+              <li class="skill-item">
+                <div class="skill-meta">
+                  <span>JavaScript Dasar &amp; Interaktivitas</span>
+                  <span class="mono-value">72%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" style="--level: 0.72;"></div>
+                </div>
+              </li>
+
+              <li class="skill-item">
+                <div class="skill-meta">
+                  <span>Logika &amp; Dasar Algoritma</span>
+                  <span class="mono-value">82%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" style="--level: 0.82;"></div>
+                </div>
+              </li>
+
+              <li class="skill-item">
+                <div class="skill-meta">
+                  <span>Ketepatan &amp; Riset Cepat (Cerdas Cermat)</span>
+                  <span class="mono-value">88%</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" style="--level: 0.88;"></div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PROYEK -->
+    <section id="proyek" class="section border-top">
+      <div class="container">
+        <div class="section-head-row reveal">
+          <div>
+            <span class="mono-label">03 / PROYEK</span>
+            <h2>Karya &amp; latihan pilihan.</h2>
+          </div>
+
+          <div class="filter-bar" id="filterBar" role="group" aria-label="Filter kategori proyek">
+            <span class="filter-indicator" id="filterIndicator" aria-hidden="true"></span>
+            <button type="button" class="filter-btn is-active" data-filter="semua" aria-pressed="true">Semua</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+            <button type="button" class="filter-btn" data-filter="akademik" aria-pressed="false">Akademik</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card stagger-item" data-category="web">
+            <div class="project-top">
+              <span class="mono-label">01</span>
+              <span class="project-cat">Web</span>
+            </div>
+            <h3>Website Portofolio Pribadi</h3>
+            <p>
+              Halaman profil minimalis satu layar dengan navigasi mulus, mode
+              terang dan gelap, serta animasi ringan berbasis CSS dan JavaScript.
+            </p>
+            <div class="project-footer">
+              <span class="tech-note">HTML &middot; CSS &middot; JS</span>
+              <button type="button" class="btn-link btn-detail" data-project-id="p1">
+                Detail
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="8 7 17 7 17 16" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card stagger-item" data-category="web">
+            <div class="project-top">
+              <span class="mono-label">02</span>
+              <span class="project-cat">Web</span>
+            </div>
+            <h3>Simulasi Kuis Cerdas Cermat</h3>
+            <p>
+              Aplikasi latihan soal interaktif dengan penghitung waktu, skor
+              otomatis, dan tampilan ringkas untuk persiapan lomba beregu.
+            </p>
+            <div class="project-footer">
+              <span class="tech-note">HTML &middot; CSS &middot; JS</span>
+              <button type="button" class="btn-link btn-detail" data-project-id="p2">
+                Detail
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="8 7 17 7 17 16" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card stagger-item" data-category="akademik">
+            <div class="project-top">
+              <span class="mono-label">03</span>
+              <span class="project-cat">Akademik</span>
+            </div>
+            <h3>Catatan Materi Ilmu Komputer</h3>
+            <p>
+              Ringkasan terstruktur mata kuliah dasar seperti logika
+              pemrograman, algoritma, dan pengenalan struktur data dalam format web.
+            </p>
+            <div class="project-footer">
+              <span class="tech-note">HTML &middot; CSS</span>
+              <button type="button" class="btn-link btn-detail" data-project-id="p3">
+                Detail
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="8 7 17 7 17 16" />
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card stagger-item" data-category="akademik">
+            <div class="project-top">
+              <span class="mono-label">04</span>
+              <span class="project-cat">Akademik</span>
+            </div>
+            <h3>Kalkulator Nilai &amp; IPK</h3>
+            <p>
+              Alat bantu hitung rata-rata nilai dan indeks prestasi semester
+              dengan validasi masukan sederhana agar praktis digunakan mahasiswa.
+            </p>
+            <div class="project-footer">
+              <span class="tech-note">HTML &middot; CSS &middot; JS</span>
+              <button type="button" class="btn-link btn-detail" data-project-id="p4">
+                Detail
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="8 7 17 7 17 16" />
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PENGALAMAN -->
+    <section id="pengalaman" class="section border-top">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label">04 / PENGALAMAN</span>
+          <h2>Perjalanan belajar &amp; kegiatan.</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item stagger-item">
+            <div class="timeline-meta">
+              <span class="mono-label">KOMPETISI AKADEMIK</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Peserta Lomba Cerdas Cermat</h3>
+              <p>
+                Mengikuti kompetisi cerdas cermat yang mengasah kemampuan
+                analisis cepat, ketelitian menjawab soal, manajemen tekanan, dan
+                koordinasi tim yang solid.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item stagger-item">
+            <div class="timeline-meta">
+              <span class="mono-label">PENDIDIKAN</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Mahasiswa Program Studi Ilmu Komputer</h3>
+              <p>
+                Mempelajari fondasi ilmu komputer mencakup pemrograman dasar,
+                logika matematika, struktur data, dan pengembangan antarmuka web
+                statis maupun interaktif.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item stagger-item">
+            <div class="timeline-meta">
+              <span class="mono-label">PROYEK MANDIRI</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Eksplorasi Pengembangan Web Front-End</h3>
+              <p>
+                Membangun halaman web sederhana dari nol dengan HTML, CSS, dan
+                JavaScript murni untuk melatih konsistensi desain, aksesibilitas,
+                dan interaksi pengguna.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. KONTAK -->
+    <section id="kontak" class="section border-top">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label">05 / KONTAK</span>
+          <h2>Mari terhubung &amp; berdiskusi.</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-lead">
+              Terbuka untuk diskusi seputar tugas, kolaborasi proyek web
+              sederhana, maupun berbagi informasi belajar Ilmu Komputer. Cara
+              tercepat untuk menghubungi saya adalah melalui Instagram.
+            </p>
+
+            <div class="instagram-card">
+              <div class="ig-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </div>
+              <div class="ig-text">
+                <span class="mono-label">INSTAGRAM</span>
+                <strong>@hanifatul.hikmah</strong>
+              </div>
+              <div class="ig-actions">
+                <button type="button" class="btn btn-subtle" id="copyIgBtn" data-handle="@hanifatul.hikmah">
+                  Salin
+                </button>
+                <a
+                  href="https://instagram.com/hanifatul.hikmah"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary magnetic"
+                >
+                  Buka
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-field">
+              <label for="senderName">Nama</label>
+              <input type="text" id="senderName" name="name" placeholder="Nama lengkap kamu" required />
+            </div>
+
+            <div class="form-field">
+              <label for="senderContact">Email atau Username Instagram</label>
+              <input type="text" id="senderContact" name="contact" placeholder="@username atau nama@email.com" required />
+            </div>
+
+            <div class="form-field">
+              <label for="senderMessage">Pesan</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Tulis pesan singkat di sini..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full magnetic">
+              Kirim Pesan
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="yearNow">2026</span> Hanifatul Hikmah &middot; Ilmu Komputer</p>
+      <a href="#profil" class="footer-top">Kembali ke atas &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- MODAL DETAIL PROYEK -->
+  <div class="modal-overlay" id="projectModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <span class="mono-label" id="modalCategory">KATEGORI</span>
+        <button type="button" class="icon-btn" id="modalClose" aria-label="Tutup detail proyek">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <h3 id="modalTitle">Judul Proyek</h3>
+      <p id="modalDesc" class="modal-desc"></p>
+      <div class="modal-tags" id="modalTags"></div>
+      <p class="modal-note" id="modalNote"></p>
+    </div>
+  </div>
+</body>
+</html>
